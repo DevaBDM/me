@@ -125,7 +125,7 @@
             <div class="status-card">
               <span class="status-dot"></span>
               <span
-                >Open to software, embedded, web, electrical &amp; computers
+                >Open to software, embedded, IT, electrical &amp; computers
                 roles</span
               >
             </div>
@@ -602,20 +602,13 @@
                 <p class="project-type">Cross-platform · Qt 6 / QML · C++</p>
                 <h3>WLDU App</h3>
                 <p>
-                  Solo, end-to-end university management application for Windows
-                  and Android (x86/x64, ARMv7/ARMv8). Students get schedules,
-                  courses, materials, announcements, profiles, and offline use
-                  on one app — no public store; distribution and updates run
-                  through a managed channel (t.me/WLDUAPP). Stack: Qt 6 Quick /
-                  QML UI, C++ logic, SQLite local store, hash-based selective
-                  sync from GitHub-hosted data, signed self-update, and an
-                  instructor upload tool. Layered architecture separates
-                  presentation, synchronization, data access, and profile
-                  management so content can refresh without reinstall. About a
-                  year of demonstration use in the ECE department (I managed
-                  data and schedules); informal use in Mechanical Engineering.
-                  No institutional adoption yet — built to prove the product
-                  under real campus constraints.
+                  Solo university management app for Windows and Android.
+                  Schedules, courses, materials, announcements, and offline use
+                  in one place. Stack: Qt 6 / QML, C++, SQLite, hash-based
+                  selective sync, and signed self-update via a managed channel
+                  (t.me/WLDUAPP). About a year of pilot use in the ECE
+                  department; informal use in Mechanical Engineering. No
+                  institutional adoption yet.
                 </p>
                 <div class="project-links">
                   <a
@@ -662,23 +655,15 @@
                 <p class="project-type">Capstone · Full-stack + edge</p>
                 <h3>Smart Digital Signage System</h3>
                 <p>
-                  B.Sc. graduation project: replace paper notices and
-                  disconnected screens with a centrally managed campus display
-                  network. Staff publish announcements, images, video, and
-                  slides to selected locations; administrators monitor devices
-                  and configure behavior. I designed the architecture,
-                  workflows, and requirements — device registry, heartbeats,
-                  offline queues, RBAC, scheduling, emergency messaging — and
-                  directed AI agents to implement the web stack (Node.js,
-                  Express, Prisma, PostgreSQL, React/TypeScript, Socket.IO),
-                  then reviewed, integrated, tested, and debugged the system.
-                  Edge side: PIR motion and ambient-light sensing with automatic
-                  brightness. Demonstrated with an Arduino for sensors and a
-                  laptop booting a Debian live image standing in for Raspberry
-                  Pi — no real Pi hardware in the demo. The ~130-display campus
-                  plan is a deployment design, not a deployment. Documentation
-                  and knowledge transferred to university IT. Honest scope: web
-                  stack is project-level via directed AI work; C++/Qt/systems
+                  B.Sc. capstone: centrally managed campus display network for
+                  announcements, images, video, and slides. I designed the
+                  architecture and workflows (device registry, scheduling,
+                  offline queues, emergency messaging) and directed AI agents
+                  for the web stack (Node.js, React/TypeScript, PostgreSQL),
+                  then integrated and tested the system. Edge sensing (PIR,
+                  ambient light) demonstrated with Arduino and a Debian
+                  live-boot laptop standing in for Raspberry Pi. The ~130-display
+                  campus plan is a design, not a deployment. C++/Qt/systems
                   remain my core mastery.
                 </p>
                 <div class="project-links">
@@ -721,25 +706,15 @@
                 <p class="project-type">Embedded · LoRa · INSA 2026</p>
                 <h3>SLF-EWN — Landslide / Flood Early-Warning</h3>
                 <p>
-                  End-to-end embedded monitoring system developed as Group 1
-                  lead at the INSA National Cyber Talent Summer Camp. Goal:
-                  detect rising subsurface moisture and ground movement before
-                  slope failure — sensing near the hazard, communicating without
-                  buried cables. Buried ATmega328P nodes wake from low-power
-                  sleep, power sensors only while measuring (capacitive moisture
-                  + LIS3DH tilt), pack CRC-protected 12-byte frames, and send
-                  them through roughly one metre of soil via SX1278 / Ra-02 LoRa
-                  to a surface tower. The tower validates frames, stores 16-byte
-                  records in W25Q64 SPI flash (continues logging when the PC is
-                  offline), and serves data to a Qt 6 / QML desktop dashboard
-                  over USB-UART. Production firmware is kept separate from
-                  Proteus fake-device firmware so the shared protocol is tested
-                  end-to-end before fabrication. One-layer through-hole PCB
-                  designs; 3–7 year battery life on Li-SOCl2 is a
-                  <strong style="color: var(--text)">design target</strong>.
-                  Status: simulation-stage (working code, design, dashboard,
-                  demo video) — no hardware fabricated yet; Phase II still
-                  running.
+                  Embedded monitoring system developed as Group 1 lead at the
+                  INSA National Cyber Talent Summer Camp. Buried ATmega328P
+                  nodes sense subsurface moisture and tilt, then send
+                  CRC-protected frames through soil via LoRa to a surface tower
+                  that logs to SPI flash and feeds a Qt/QML dashboard. Low-power
+                  sleep, FET-gated sensors, and a shared protocol tested in
+                  Proteus before fabrication. Status: simulation-stage (working
+                  firmware, design, dashboard, demo video) — no hardware
+                  fabricated yet; Phase II still running.
                 </p>
                 <div class="project-links">
                   <a
@@ -769,20 +744,13 @@
                 <p class="project-type">Browser · Manifest V3 · JavaScript</p>
                 <h3>Browser Automation Extension</h3>
                 <p>
-                  Manifest V3 Chrome extension built with JavaScript and esbuild
-                  for monitoring dynamic, frame-based web interfaces and
-                  triggering configured actions when target elements appear. Uses
-                  MutationObserver on a configured container, content scripts
-                  coordinated by a background service worker, frame monitoring,
-                  and per-tab toolbar status (active / stopped / disconnected).
-                  Marks processed elements to avoid duplicates and stops cleanly
-                  when the target interface is removed. Built for real
-                  operational use — and for several years after family support
-                  ended it became the main source of income that funded a
-                  laptop, phone, living costs, and continued education. That
-                  market later closed in Ethiopia; the product remains a clear
-                  example of shipping a useful tool under constraint and turning
-                  technical skill into independence.
+                  Manifest V3 Chrome extension (JavaScript, esbuild) for
+                  monitoring dynamic web interfaces and triggering configured
+                  actions when target elements appear. MutationObserver,
+                  content scripts, background service worker, and per-tab
+                  toolbar status. Built for real operational use; for several
+                  years it was the main income that funded education and living
+                  costs after family support ended.
                 </p>
               </div>
             </article>
@@ -916,8 +884,7 @@
           <h2>Let’s build something that holds up in the real world.</h2>
           <p style="max-width: 36rem">
             Open to software, systems, embedded, full-stack web, and related
-            engineering roles — and to Master’s study in embedded systems,
-            electronics, robotics, and vision-related fields.
+            engineering roles.
           </p>
           <div class="contact-info">
             <a href="mailto:dawitberhandm@gmail.com" class="contact-card">
